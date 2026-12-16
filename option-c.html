@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Option C, One second | Secure Traces</title>
+<meta name="description" content="AI first cybersecurity and healthcare technology for the modern enterprise. 24/7 SOC operations, agentic AI, and healthcare and pharma modernization from Secure Traces.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/shared.css"><link rel="stylesheet" href="assets/scroll-story.css">
+<style>
+@font-face{font-family:"Newsreader";src:url(assets/fonts/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(assets/fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
+:root{--g:#06281f;--mid:#0b4a37;--pale:#e7f3df;--leaf:#cbe5bd;--paper:#f6f8f2;--ink:#0b2019;--mute:#33473c;--amb:#ffb32a;--pad:clamp(1.25rem,.5rem + 3.4vw,4.5rem);--mbg:var(--amb);--mfg:var(--ink);--story-accent:var(--amb);--story-top:0rem;--story-radius:0px;--gap:clamp(1.5rem,3.4vw,3.5rem);--se:Newsreader,Georgia,serif}
+html{scroll-padding-top:4.5rem}
+body{font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.se{font-family:var(--se);font-weight:400;line-height:1.04;letter-spacing:-.02em}
+h2{font-size:clamp(2.3rem,1.3rem + 3.7vw,5rem);line-height:1;letter-spacing:-.026em}
+h3{font-size:clamp(1.6rem,1.35rem + .9vw,2.15rem)}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px}
+.lite :focus-visible{outline-color:#0b4a37}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.4rem 1.75rem;border-radius:999px;background:var(--amb);color:var(--ink);text-decoration:none;font-weight:600;border:0;cursor:pointer;transition:background .12s,color .12s}
+.btn:hover{background:#fff}.lite .btn{background:var(--mid);color:#fff}.lite .btn:hover{background:var(--ink)}
+.quiet{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600;text-underline-offset:.35em;text-decoration-thickness:1px}.quiet:hover{text-decoration-thickness:2px}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.75rem}
+.ph p,.x,.dl li,.pro dt,.pro dd,.cd p,.fit p,.al p{text-wrap:balance}
+section{padding:clamp(4rem,8vw,8rem) var(--pad)}
+.dk{background:var(--g);color:var(--pale)}
+
+/* header: name left, one menu button right, at every size. The menu is a full page index */
+.top{position:absolute;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1.25rem var(--pad);color:var(--pale)}
+.top>a img{width:8.25rem;transition:width .16s}
+.top .go{display:none}.rg{display:flex;align-items:center;gap:1.5rem}
+.bar header.top{position:fixed;inset:0 0 auto;height:4.5rem;padding-block:0;background:var(--g);transform:translateY(-101%);visibility:hidden}
+.bar.bar-on header.top,.bar.menu-open header.top,.bar header.top:focus-within{transform:none;visibility:visible}
+.bar .top>a img{width:6.75rem}.bar .top .go{display:inline-flex;min-height:2.75rem;padding:.2rem 1.4rem}
+/* the one dot walks along the bar as the page is read */
+.bar:not(.menu-open) .top::before{content:"";position:absolute;inset:auto 0 -1px;height:5px;background:radial-gradient(circle,#8fae9b 1.1px,transparent 1.6px) 0 50%/.625rem 5px,var(--g)}
+.bar:not(.menu-open) .top::after{content:"";position:absolute;bottom:-.3rem;left:calc(var(--y,0)*(100% - .8rem));width:.8rem;height:.8rem;border-radius:50%;background:var(--amb)}
+.menu-open .top .go{display:none}
+.top .mb{display:inline-flex;gap:.75rem;padding:0 .25rem;font-size:1.0625rem;position:relative;z-index:52}
+.mb i{width:1.75rem;height:.62rem;border-block:2px solid currentColor;transition:height .14s}.mb:hover i{height:.95rem}
+header.top nav#menu{display:block;position:fixed;inset:0;z-index:51;overflow:auto;overscroll-behavior:contain;background:var(--amb);color:var(--ink);padding:6.5rem var(--pad) 6.5rem;visibility:hidden;clip-path:inset(0 0 100% 0);transition:clip-path .24s ease-out,visibility 0s .24s}
+.menu-open header.top{position:fixed;transform:none;color:var(--ink);z-index:55}.menu-open header.top>a{position:relative;z-index:52}.menu-open .top>a img{filter:brightness(0)}
+.menu-open header.top nav#menu{visibility:visible;clip-path:inset(0);transition:clip-path .24s ease-out}
+.ix{display:grid;gap:1.75rem}
+.ix a{font-family:var(--se);text-decoration:none;display:inline-flex;align-items:center;min-height:2.75rem;letter-spacing:-.012em;line-height:1.12}
+.ix a[aria-current]::before{content:"";width:.34em;height:.34em;border-radius:50%;background:var(--ink);margin-right:.22em;flex:none}
+.ix .tl a{font-size:clamp(1.5rem,1.2rem + 1vw,2.25rem)}
+.ix a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.16em}
+.ix .l1{font-size:clamp(2.75rem,2rem + 3vw,4.75rem);letter-spacing:-.03em;line-height:1}
+.ix .l2 a{font-size:clamp(1.3125rem,1.15rem + .6vw,1.75rem)}
+.ix .l2 .va{font:600 1.0625rem/1.3 "Schibsted Grotesk",sans-serif;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+.ix :focus-visible,.menu-open .mb:focus-visible{outline-color:var(--ink)}
+
+/* hero */
+#home{padding:0}
+.hero{position:relative;background:var(--g);color:var(--pale);height:calc(100svh - 7.5rem);min-height:36rem;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:5.5rem var(--pad) clamp(1.75rem,3.4svh,2.75rem)}
+.hero picture img,.hero canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero.live picture{visibility:hidden}
+.hero>*:not(picture):not(canvas){position:relative;z-index:2}
+.hero{--h:min(14.6vw,27.5svh)}
+h1{font-size:var(--h);line-height:.84;letter-spacing:-.05em;margin-left:-.045em}
+h1 b{font-weight:400;color:var(--amb)}
+h1 span{display:block}
+.hb{display:grid;gap:1.1rem 3rem;align-items:end}
+.hb .ln{font:400 clamp(1.375rem,1.15rem + .85vw,2rem)/1.12 var(--se);letter-spacing:-.015em}
+.hb .tx{line-height:1.5}
+.ag{font:400 1.375rem/1.2 var(--se)}
+.sc{display:inline-flex;align-items:center;min-height:2.75rem;gap:.7rem;text-decoration:none;font-weight:600}.sc::after{content:"";width:1px;height:2.2rem;background:currentColor}.sc:hover{text-decoration:underline;text-underline-offset:.3em}
+.und{background:var(--pale);padding:0 var(--pad) clamp(3rem,6vw,6rem)}
+.bd{display:flex;flex-wrap:wrap;gap:.4rem 2.5rem;justify-content:space-between;padding:1.6rem 0 1.5rem;font:400 clamp(1.375rem,1.1rem + 1.1vw,2.1rem)/1.15 var(--se);letter-spacing:-.015em}
+.cd li:first-child img{margin-left:-1.2rem}.cd{display:grid;border-top:2px solid var(--ink)}
+.cd a{display:grid;gap:1rem;align-content:start;text-decoration:none;height:100%;padding:1.75rem 0 2rem}
+.cd li+li{border-top:1px solid #0b201940}
+.cd img{width:min(100%,17rem)}
+.cd h3{font-size:clamp(1.9rem,1.5rem + 1.5vw,3rem)}.cd a:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
+.cd .k{font-weight:600}.cd .g{color:var(--mute)}
+
+/* trust */
+#trust{padding-block:clamp(3.5rem,6vw,6rem);display:grid;gap:1.75rem var(--gap)}
+#trust h2{font-size:clamp(1.5rem,1.3rem + .7vw,2rem);line-height:1.12;letter-spacing:-.012em}
+.nm9{display:flex;flex-wrap:wrap;align-items:center;font:400 clamp(2rem,1rem + 4vw,4.4rem)/1.16 var(--se);letter-spacing:-.03em}
+.nm9 li{display:flex;align-items:center}
+.nm9 li{margin-right:.42em}.nm9 li::before{content:"";width:.24em;height:.24em;border-radius:50%;background:var(--mid);margin:.1em .2em 0 0;flex:none}
+
+/* why */
+#why{padding-top:0;display:grid;gap:var(--gap)}
+#why .k{font:400 clamp(1.375rem,1.2rem + .6vw,1.75rem)/1.2 var(--se);letter-spacing:-.01em;color:var(--mid)}
+#why figure{background:var(--leaf);margin-left:calc(var(--pad)*-1)}#why figure img{width:100%;height:100%;object-fit:cover}
+#why .tx p+p{margin-top:1.1rem}
+#why .tx h3{margin:2.25rem 0 .5rem}
+.dl li{position:relative;padding:.8rem 0 .8rem 1.9rem}.dl li::before{content:"";position:absolute;left:0;top:1.25rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--amb)}
+
+/* start */
+#start{background:var(--mid);color:#fff;display:grid;gap:2.5rem var(--gap)}
+#start .k{font-weight:600;color:var(--amb);margin-bottom:1.25rem}
+#start p.x{margin-top:1.5rem;max-width:34rem;font-size:1.1875rem;line-height:1.5}
+.sun{display:grid;place-items:center;text-align:center;width:min(19rem,74vw);aspect-ratio:1;border-radius:50%;background:var(--amb);color:var(--ink);font:400 clamp(2rem,1.6rem + 1.2vw,2.75rem)/1 var(--se);letter-spacing:-.02em;text-decoration:none;padding:2rem;transition:background .12s}
+.sun:hover{background:#fff}
+
+/* mission */
+#mission h2{max-width:15ch}
+#mission .mh{display:grid;gap:1.5rem var(--gap)}
+#mission .mh div{align-self:end}#mission .mh .k{font-weight:600;margin-bottom:.6rem;color:var(--mid)}
+.wd{margin-top:clamp(2.5rem,6vw,6rem)}
+.wd li{display:grid;gap:.25rem 2rem;padding:clamp(.6rem,1.4vw,1.4rem) 0}
+.wd h3{font-size:clamp(3.9rem,1.2rem + 11.4vw,12rem);line-height:.86;letter-spacing:-.05em}
+.wd p{font-size:1.1875rem;line-height:1.4;max-width:15rem}
+
+/* process */
+#process{padding:0}
+.ph{padding:clamp(4rem,8vw,8rem) var(--pad) clamp(2.5rem,5vw,5rem);display:grid;gap:1.75rem var(--gap)}
+.ph h2{font-size:clamp(2.5rem,1rem + 6.6vw,9rem);line-height:.94;letter-spacing:-.035em}
+.ph p{font:400 clamp(1.3125rem,1.1rem + .9vw,1.875rem)/1.24 var(--se);letter-spacing:-.012em;max-width:34rem}.ph .k{color:var(--amb)}.ph>div{display:grid;gap:.6rem var(--gap)}
+.story__step{padding:0 var(--pad) 3rem}.story__step h3{font-size:clamp(1.9rem,1.4rem + 1.6vw,2.6rem)}.story__step p{margin-top:.6rem;max-width:30rem;font-size:1.125rem}
+.story__step img{margin:1.25rem calc(var(--pad)*-1) 0;width:calc(100% + var(--pad)*2)!important;max-width:none}
+.rt{padding:clamp(2rem,5vw,5rem) var(--pad) clamp(4rem,7vw,7rem);display:flex;flex-wrap:wrap;gap:2.5rem clamp(2rem,4vw,4rem);align-items:end;justify-content:space-between}.rt li{position:relative}.rt li:last-child::before{content:"";position:absolute;left:calc(var(--q)*88 - var(--q)*2);top:calc(var(--q)*47 - var(--q)*2);width:calc(var(--q)*5);height:calc(var(--q)*5);border-radius:50%;background:var(--amb);box-shadow:0 0 0 calc(var(--q)*1.5) var(--g)}
+.rt li p{margin-top:1.25rem;font-size:1.125rem}.rt b{font:400 clamp(3.5rem,2.4rem + 4vw,6.5rem)/.9 var(--se);letter-spacing:-.04em;display:block}
+:root{--q:2.5px}
+.ds{--p:var(--q);display:block;width:calc(var(--c)*var(--p));height:calc(var(--r)*var(--p));background:radial-gradient(circle,var(--dc,#bfe08f) 32%,transparent 42%) 0 0/var(--p) var(--p)}
+
+/* journey */
+#journey{background:var(--pale)}
+#journey .jh{display:grid;gap:1.25rem var(--gap)}
+#journey .jh .k{font:400 1.5rem/1.2 var(--se);margin-bottom:.6rem;color:var(--mid)}#journey .jh p:last-child{max-width:26rem}
+.sz{display:grid;gap:2.75rem;margin-top:clamp(3rem,6vw,6rem)}
+.sz .ds{--p:clamp(1.75rem,3.55vw,4.4rem)!important;background-image:radial-gradient(circle closest-side,#0b4a37 82%,transparent 85%)}
+.sz li{display:flex;flex-direction:column}
+.sz b{font:400 clamp(3.5rem,2.6rem + 3.2vw,6rem)/.9 var(--se);letter-spacing:-.04em;margin-top:1.4rem}
+.sz h3{font:600 1.1875rem/1.3 "Schibsted Grotesk",sans-serif;letter-spacing:0;margin-top:.5rem}.sz p{color:var(--mute)}
+
+/* film */
+#video{background:var(--mid);color:#fff;display:grid;gap:2.5rem var(--gap);padding-right:0}
+#video>div{padding-right:var(--pad)}#video h2{font-size:clamp(2.2rem,1.5rem + 2.4vw,3.6rem)}
+#video .k{font-weight:600;margin-top:2rem}#video .x{margin-top:1.25rem;max-width:28rem}
+
+/* deliver: three circles that overlap */
+#deliver .h{display:grid;gap:1.5rem var(--gap)}
+#deliver .h .k{font-weight:600;color:var(--mid);margin-bottom:.5rem}
+.cir{margin-top:clamp(2.5rem,5vw,4.5rem);display:grid}
+.cir>li{padding:2.25rem 1.5rem 2.5rem}.cir>li:nth-child(1){background:var(--leaf)}.cir>li:nth-child(2){background:var(--amb)}.cir>li:nth-child(3){background:var(--mid);color:#fff}
+.cir ul{font-weight:600;line-height:1.7}.cir p{margin:.75rem 0 .9rem}
+.fit{margin-top:clamp(4rem,8vw,8rem);display:grid;gap:1.5rem var(--gap);align-items:end}
+.fit h2{font-size:clamp(2.1rem,1.4rem + 2.6vw,3.9rem)}.fit .k{font:400 1.5rem/1.2 var(--se);color:var(--mid);margin-bottom:.9rem}.fit .act{margin-top:1.5rem}
+
+/* services */
+#services{padding:0}
+.pro{background:var(--pale);padding:clamp(4rem,7vw,7rem) var(--pad);display:grid;gap:2rem var(--gap)}
+.pro h2{font-size:clamp(2.2rem,1.4rem + 3vw,4.25rem)}
+.pro dl{display:grid;gap:1.5rem;margin-top:2rem}.pro dt{font:400 1.625rem/1.12 var(--se);letter-spacing:-.012em}.pro dd{margin-top:.35rem;color:var(--mute)}
+.pro .quiet{margin-top:1.25rem}
+.toc{padding:clamp(4.5rem,9vw,9rem) var(--pad)}
+.toc .h{display:grid;gap:1.25rem var(--gap);margin-bottom:clamp(2rem,4vw,4rem)}.toc .h p{max-width:34rem;font-size:1.1875rem}.hl{display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:baseline}.hl h2{max-width:21ch}
+.toc li a{display:grid;gap:.9rem 2rem;padding:1.5rem 0;text-decoration:none}
+.toc .im{width:8rem;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--leaf);transition:background .12s}.toc .im img{width:100%;height:100%;object-fit:cover}
+.toc a:hover .im{background:var(--amb)}
+.toc .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1rem}
+.toc h3{font-size:clamp(1.75rem,1.35rem + 1.5vw,2.75rem)}.toc a:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.13em}
+.toc .k{font-weight:600}
+.toc .d{max-width:40rem;margin-top:.6rem}.toc .m{display:inline-block;font-weight:600;margin-top:.5rem;text-decoration:underline;text-underline-offset:.35em;text-decoration-thickness:1px}
+
+/* pillars */
+#pillars .h .k{font-weight:600;color:var(--amb);margin-bottom:1rem}#pillars .h .k~p{margin-top:1.5rem;max-width:28rem}#pillars .h .btn{margin-top:1.75rem}
+#pillars .b{display:grid;gap:3.5rem var(--gap)}
+.pl li{display:grid;gap:.75rem 2rem;padding-bottom:clamp(2.5rem,4.6vw,5rem)}.pl li:last-child{padding:0}
+.pl .n b{font:400 clamp(6rem,3rem + 5.6vw,11rem)/.74 var(--se);white-space:nowrap;letter-spacing:-.065em;color:var(--amb);display:block;margin-left:-.04em}.pl .n span{display:block;margin-top:1.1rem}
+.pl .g{margin-top:.5rem;font-weight:600}.pl .g:empty{display:none}.pl .p{margin-top:.6rem}
+.plt{display:grid;background:var(--leaf);color:var(--ink);margin:clamp(3.5rem,7vw,7rem) calc(var(--pad)*-1) calc(clamp(4rem,8vw,8rem)*-1)}.pi{overflow:hidden}.pi img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.pt2{padding:clamp(2rem,5vw,5rem) var(--pad);align-self:end}.pt2 .k{font-weight:600}.pt2 h3{font-size:clamp(2.1rem,1.4rem + 2.4vw,3.9rem);line-height:1;letter-spacing:-.025em;margin:.5rem 0 1.75rem}
+.pt2 ul{display:grid;grid-template-columns:auto auto;justify-content:start;gap:0 1.5rem}.pt2 li{display:flex;align-items:center;font:400 1.5rem/1.5 var(--se);margin-right:1.1rem}.pt2 li::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--mid);margin-right:.5rem}
+
+/* clients */
+#clients{background:var(--amb)}
+#clients .big{font:400 clamp(2rem,1rem + 3.7vw,5.1rem)/1.04 var(--se);letter-spacing:-.028em}
+#clients cite{font:600 1.0625rem/1.45 "Schibsted Grotesk",sans-serif;letter-spacing:0;display:block;margin-top:1.4rem}#clients cite span{display:block;font-weight:400}
+.two{display:grid;gap:2.5rem var(--gap);margin-top:clamp(3rem,6vw,6rem)}
+.two .q{font:400 clamp(1.4rem,1.25rem + .6vw,1.75rem)/1.24 var(--se);letter-spacing:-.012em}
+#clients .e{display:grid;gap:1.25rem var(--gap);margin-top:clamp(3.5rem,7vw,7rem);padding-top:1.5rem;border-top:2px solid var(--ink)}
+#clients .e h2{font-size:clamp(2rem,1.5rem + 1.8vw,3.25rem)}#clients .e .k{font-weight:600}#clients .e div .k{margin-top:1rem}
+
+/* insights */
+#insights .h{display:grid;gap:1rem var(--gap);align-items:end;margin-bottom:clamp(2rem,4vw,3.5rem)}#insights .h .k{font-weight:600;color:var(--mid);margin-bottom:.4rem}#insights .h .btn{justify-self:start}
+.ps{display:grid;gap:2.25rem var(--gap)}.ps a{text-decoration:none;display:grid;gap:1.1rem 1.5rem;align-items:start}
+.ps i{display:block;background:var(--leaf);overflow:hidden;transition:background .12s}.ps i img{width:100%;height:100%;object-fit:cover}.ps a:hover i{background:var(--amb)}
+.ps .one i img{transform:scale(1.09)}.ps li:nth-child(4) i img{transform:scale(1.9);transform-origin:8% 78%}
+.ps h3{font-size:1.5rem;line-height:1.14;margin:.25rem 0 .5rem}.ps a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.ps time{font-weight:600}.ps .one i{background:var(--amb)}.ps .one a:hover i{background:var(--leaf)}.ps .one h3{font-size:clamp(1.9rem,1.5rem + 1.6vw,3.1rem);line-height:1.03}
+
+/* alliances: the row of dots sits on the edge between two sections */
+#insights{padding-bottom:clamp(8rem,17vw,19rem)}
+#alliances{background:var(--pale);padding-top:0}
+.bead{display:grid;grid-template-columns:repeat(3,1fr);margin:0 calc(var(--pad)*-1);transform:translateY(-25%)}
+.bead li{aspect-ratio:1;border-radius:50%;background:var(--mid);color:#fff;display:grid;place-items:center;text-align:center;padding:6%;font:400 clamp(1.125rem,.75rem + 1.2vw,2.1rem)/1.06 var(--se);letter-spacing:-.018em}
+.bead li:nth-child(even){background:var(--g)}
+.al{display:grid;gap:1.5rem var(--gap)}.al h2{font-size:clamp(2.1rem,1.2rem + 3.7vw,5.4rem)}.al p{max-width:30rem}
+
+/* certs: four lines as large as the page */
+#certs .h{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;align-items:baseline;margin-bottom:clamp(1.5rem,3vw,3rem)}#certs .k{font-weight:600;color:var(--amb)}#certs h2{font-size:clamp(1.75rem,1.3rem + 1.6vw,2.9rem);line-height:1.04}
+.ce li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1.5rem;padding:clamp(.9rem,1.5vw,1.6rem) 0;border-top:1px solid #8fae9b66}
+.ce b{font:400 clamp(2rem,9.3vw,10.5rem)/.92 var(--se);letter-spacing:-.045em}
+.ce span{display:inline-flex;align-items:center;gap:.6rem;font-weight:600}.ce span::before{content:"";width:1rem;height:1rem;border-radius:50%;background:var(--amb)}
+.ld{flex:1;min-width:2rem;height:.4rem;background:radial-gradient(circle,currentColor 1.4px,transparent 1.9px) 0 50%/.625rem .4rem;opacity:.7}
+
+/* faq */
+#faq{display:grid;gap:2rem var(--gap)}#faq .k{font:400 1.5rem/1.2 var(--se);color:var(--mid);margin-bottom:.6rem}#faq header p:last-child{margin-top:1.25rem;max-width:24rem}
+details{border-bottom:1px solid #0b201933}details:first-child{border-top:2px solid var(--ink)}
+summary{display:grid;grid-template-columns:1fr 1.1rem;gap:1.5rem;align-items:center;padding:1.15rem 0;font:400 clamp(1.375rem,1.2rem + .7vw,1.75rem)/1.16 var(--se);letter-spacing:-.012em}
+summary::after{content:"";width:1.1rem;height:1.1rem;border-radius:50%;border:2px solid var(--mid);transition:background .12s}summary:hover::after,details[open] summary::after{background:var(--amb)}summary:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+details p{max-width:44rem;padding:0 2.5rem 1.6rem 0}
+
+/* contact: the dark field on one side, a white sheet on the other */
+#contact{padding:0;display:grid}
+.cl{position:relative;padding:clamp(4rem,8vw,8rem) var(--pad) clamp(3rem,6vw,6rem);display:flex;flex-direction:column;background:url(assets/c/contact.webp) 100% 100%/cover}
+.cl h2{font-size:clamp(2.6rem,1.4rem + 4.2vw,6rem)}
+.cl .k{font-weight:600;color:var(--amb);margin-top:2rem}.cl .x{margin-top:.4rem;max-width:26rem;font-size:1.1875rem;line-height:1.5}
+.cl address{font:400 clamp(1.375rem,1.2rem + .7vw,1.75rem)/1.25 var(--se);margin-top:clamp(2.5rem,5vw,5rem);display:grid;justify-items:start}.cl address a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration-thickness:1px;text-underline-offset:.2em}.cl address a:first-child{font-size:clamp(2.2rem,1.6rem + 2vw,3.5rem);letter-spacing:-.03em;text-decoration:none;min-height:3.5rem}.cl address a:hover{color:var(--amb)}
+.cf{background:#fff;color:var(--ink);padding:clamp(3rem,7vw,7rem) var(--pad)}
+.cf form{display:grid;gap:clamp(1.5rem,2.4vw,2.4rem) var(--gap);align-content:start}
+.field label{font:400 1.5rem/1.2 var(--se);letter-spacing:-.01em}.field input,.field textarea{background:none;border:0;border-bottom:2px solid #5f7368;padding-inline:0;font-size:1.1875rem}.field textarea{min-height:8rem;resize:vertical}.field ::placeholder{color:#5d6f65;opacity:1}.field input:hover,.field textarea:hover{border-color:var(--ink)}.field :focus-visible{outline:0;border-color:var(--mid);box-shadow:0 3px 0 var(--amb)}.err{color:#a02b00;font-weight:600}
+.cf .btn{min-height:4rem;font-size:1.1875rem;padding-inline:2.75rem}.cf .btn:hover{background:var(--ink);color:#fff}.cf :focus-visible{outline-color:var(--mid)}
+
+/* footer: one large closing line, links as running text, and the name drawn with the same 25,000 dots */
+body>footer{background:var(--pale);padding:clamp(3.5rem,7vw,7rem) var(--pad) 0}
+.fl{font:400 clamp(2.6rem,1.3rem + 5vw,8rem)/.96 var(--se);letter-spacing:-.04em;text-wrap:balance}
+.fr{display:grid;gap:2.5rem var(--gap);margin-top:clamp(2.5rem,6vw,6rem)}
+.run{font:400 clamp(1.3125rem,1.2rem + .5vw,1.5625rem)/1.8 var(--se);letter-spacing:-.008em;text-wrap:wrap}
+.gr{display:grid;gap:0 2rem}.gr+.gr{margin-top:1.25rem}.fr h2{font:600 1.0625rem/1.3 "Schibsted Grotesk",sans-serif;letter-spacing:0;padding:.75rem 0 0}
+body>footer a{text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:#0b201966;transition:text-decoration-color .12s}body>footer a:hover{text-decoration-color:currentColor;text-decoration-thickness:2px}
+.ad{font-style:normal;display:grid;justify-items:start;align-content:start}.ad a{display:inline-flex;align-items:center;min-height:2.75rem;font:400 clamp(1.3125rem,1.2rem + .5vw,1.5625rem)/1.25 var(--se)}.ad a:first-child{font-size:clamp(2.2rem,1.6rem + 1.6vw,3.1rem);letter-spacing:-.03em;text-decoration:none;min-height:3.25rem}.ad a:first-child:hover{text-decoration:underline}
+.fe{margin-top:clamp(2.5rem,5vw,5rem);padding-top:1.5rem;border-top:2px solid var(--ink);display:grid;gap:1.25rem var(--gap);align-items:start}.fe img{width:9rem}.lg a{display:inline-flex;align-items:center;min-height:2.75rem;margin-right:1.1rem}.lg{margin-top:-.6rem}
+.wm{display:block;margin:clamp(1.5rem,3vw,3rem) calc(var(--pad)*-1) 0}.wm img{width:100%}
+
+@media(min-width:40rem){.ix .l2{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}.cf form{grid-template-columns:1fr 1fr}.cf .w{grid-column:1/-1}.cf .btn{justify-self:start;width:auto}.toc li a{grid-template-columns:8rem 1fr;align-items:center}.pl li{grid-template-columns:15rem 1fr}.ps .s a{grid-template-columns:11rem 1fr}.wd li{grid-template-columns:auto 1fr;align-items:end}.wd p{padding-bottom:.4rem}.two{grid-template-columns:7fr 5fr}}
+@media(min-width:62rem){
+.ix{gap:1.6rem}.ix>li{display:grid;grid-template-columns:3fr 9fr;gap:2rem;align-items:start}.ix .l2{padding-top:.5rem;column-gap:1.5rem}.ix .l2 a{font-size:clamp(1.25rem,.6rem + 1.15vw,1.75rem)!important}.ix .l2 a.va{font-size:1.0625rem!important}.ix>li+li{border-top:1px solid #0b201955;padding-top:1.6rem}.ix>.lst{display:flex;gap:4rem;align-items:center}.ix .tl{margin-left:auto}
+.hb{grid-template-columns:5fr 4fr auto}.hero>.ag{position:absolute!important;left:calc(var(--pad) + var(--h)*4.72);top:calc(5.5rem + var(--h)*.56);font-size:clamp(1.375rem,1rem + .9vw,1.9rem)}
+.cd{grid-template-columns:5fr 4fr 4fr}.cd li+li{border-top:0;border-left:1px solid #0b201940}.cd li+li a{padding-left:var(--gap)}.cd li:not(:last-child) a{padding-right:var(--gap)}.cd h3{min-height:2.08em;display:flex;align-items:flex-end}.cd .k{margin-top:.75rem}
+#trust{grid-template-columns:3fr 9fr}
+#why{grid-template-columns:repeat(12,1fr)}#why h2{grid-column:1/9}#why .k{grid-column:9/13;align-self:end}#why figure{grid-column:1/8}#why .tx{grid-column:8/13}
+#start{grid-template-columns:8fr 4fr;align-items:start}.sg{justify-self:end;display:grid;justify-items:center;gap:.75rem}.sun{width:clamp(19rem,30vw,32rem);margin-top:calc(clamp(4rem,8vw,8rem)*-1 - 7rem)}
+#mission .mh{grid-template-columns:7fr 5fr}.wd li:nth-child(2){margin-left:11%}.wd li:nth-child(3){margin-left:22%}
+.ph{gap:3rem}.ph>div{grid-template-columns:repeat(12,1fr)}.ph .k{grid-column:1/5}.ph .k+p{grid-column:7/13}
+.story.is-live{grid-template-columns:minmax(0,1fr);gap:0}.story.is-live .story__steps{grid-area:1/1;position:relative;z-index:2;pointer-events:none}.story.is-live .story__stage{grid-area:1/1;align-self:start;top:0;height:100svh;background:var(--g);contain:paint}
+.story.is-live .story__step{min-height:100svh;justify-content:flex-end;align-items:flex-start;padding:0 var(--pad) 13svh}
+.story.is-live .story__step h3,.story.is-live .story__step p{pointer-events:auto;background:var(--pale);color:var(--ink);width:min(27rem,32vw);max-width:none;margin:0;padding:1.75rem 2rem 0}.story.is-live .story__step p{padding:.75rem 2rem 2rem;margin-top:-1px}
+.story .story__stage img{left:0;width:100%;max-width:none}.story .story__stage img[src*='/c/s']{left:36%;width:62%;object-fit:contain}.story .story__stage.gl img{display:none}.story__stage canvas,.lnk{position:absolute;inset:0;width:100%;height:100%}.lnk{opacity:0;transition:opacity .3s}.lnk.on{opacity:1;transition:opacity .4s .9s}
+.story__label{display:none}.story__bar{height:4px}
+.rt{flex-wrap:nowrap}:root{--q:3px}
+#journey{display:grid;grid-template:"t t c" auto "a b c" 1fr/1fr 1.15fr auto;gap:clamp(3rem,5vw,5rem) var(--gap);align-items:end}#journey .jh{grid-area:t;align-self:start;grid-template-columns:1fr 1fr}#journey h2{grid-column:1/-1;max-width:13ch}#journey .jh>div{grid-column:1/-1}.sz{display:contents}.sz li:nth-child(1){grid-area:a}.sz li:nth-child(2){grid-area:b}.sz li:nth-child(3){grid-area:c}.sz .ds{--p:clamp(1.75rem,4.1vw,5rem)!important}.sz li:nth-child(3) .ds{--c:5!important;--r:10!important}
+#video{grid-template-columns:4fr 8fr;align-items:end}
+#deliver .h h2{font-size:4.6vw;white-space:nowrap}#deliver .h>div{display:grid;grid-template-columns:4fr 8fr;gap:var(--gap)}#deliver .h p+p{max-width:36rem;font-size:1.1875rem}.fit{grid-template-columns:5fr 7fr}.fit>div:first-child{order:2}.fit h2{font-size:clamp(2.8rem,5vw,6rem)}
+.pro h2{font-size:clamp(3rem,5.7vw,7rem);line-height:.97;letter-spacing:-.034em}.pro>div{display:grid;grid-template-columns:4fr 8fr;gap:0 var(--gap);margin-top:1.5rem}.pro dl{grid-column:2;grid-row:1/3;margin:0;grid-template-columns:1fr 1fr;gap:var(--gap)}.pro .quiet{align-self:end;justify-self:start}
+.hl{flex-wrap:nowrap;align-items:last baseline}.toc .t{flex-wrap:nowrap}.toc .k{white-space:nowrap}.toc .e{display:grid;grid-template-columns:minmax(0,40rem) auto;justify-content:space-between;gap:2rem;align-items:end}
+#pillars .b{grid-template-columns:5fr 7fr}#pillars .h{position:sticky;top:6rem;align-self:start}.plt{grid-template-columns:7fr 6fr}.pi{max-height:34rem}
+#clients .e{grid-template-columns:2fr 6fr 4fr}
+#insights .h{grid-template-columns:1fr auto}.ps{grid-template-columns:1fr 1fr;row-gap:2.5rem}.ps .s a{grid-template-columns:13.5rem 1fr}.ps .s h3{font-size:1.625rem}.ps .one{grid-row:1/4}
+.bead{grid-template-columns:repeat(6,1fr);transform:translateY(-50%)}.al{margin-top:-2rem;grid-template-columns:4fr 8fr;align-items:end}.al h2{order:2}.ce b{font-size:clamp(2rem,7.6vw,10.5rem)}
+#faq{grid-template-columns:4fr 8fr}#faq header{position:sticky;top:3rem;align-self:start}
+#contact{grid-template-columns:1fr 1fr}.cl address{margin-top:auto;padding-top:4rem}.cf{padding-left:clamp(2rem,5vw,5rem)}.cf textarea{min-height:15rem}
+.fr{grid-template-columns:8fr 4fr}.gr{grid-template-columns:8rem 1fr}.fe{grid-template-columns:2fr 5fr 5fr}}
+@media(min-width:79rem){:root{--q:4px}}
+@media(min-width:75rem){
+.cir{grid-template-columns:repeat(3,1fr);--o:2.25rem;margin-inline:calc(var(--o)*-.5);isolation:isolate}.cir>li{aspect-ratio:1;border-radius:50%;margin-inline:calc(var(--o)*-.5);padding:7% 17% 5%;display:flex;flex-direction:column;justify-content:center;mix-blend-mode:multiply}.cir h3{min-height:2.08em;display:flex;align-items:flex-end}.cir>li:nth-child(3){mix-blend-mode:normal;z-index:-1}}
+@media(min-width:112rem){:root{--q:5px}}
+@media(max-width:61.99rem){.rt li:nth-child(1) .ds{--c:125!important;--r:80!important}.rt li:nth-child(2) .ds{--c:125!important;--r:200!important}.hero{height:auto;min-height:calc(100svh - 3.5rem);gap:1.5rem}.sg{display:grid;justify-items:start;gap:.5rem}#video{padding-right:var(--pad)}}
+@media(min-width:48rem) and (max-width:74.99rem){.cir>li{border-radius:0 999px 999px 0;padding-right:24%}}
+@media(max-width:61.99rem){header.top nav#menu{padding-bottom:0!important}.ix{gap:1.25rem;min-height:calc(100svh - 6.5rem);align-content:space-between}.ix>.lst{position:sticky;bottom:0;margin:0 calc(var(--pad)*-1);padding:1rem var(--pad) 1.5rem;background:var(--ink);color:var(--pale);display:grid;grid-template-columns:auto 1fr;gap:0 1.5rem;align-items:center}.ix .lst .l1{font-size:2rem}.ix .lst .ct{justify-self:end;background:var(--amb);color:var(--ink);border-radius:999px;padding:.2rem 1.6rem .3rem}.ix .tl{grid-column:1/-1;order:-1}.ix .tl a{font-size:1.75rem}.ix .lst :focus-visible{outline-color:#fff}.bar .rg{gap:1rem}}
+@media(max-width:47.99rem){.toc li a{grid-template-columns:5rem 1fr;column-gap:1.1rem;align-items:start}.toc .im{width:5rem}.toc .t .ld{display:none}.toc .k{flex-basis:100%;color:var(--mid)}
+.ps .s a{grid-template-columns:6.5rem 1fr!important}.ps .s i{aspect-ratio:1}
+.hero{--h:min(25vw,9rem)}h1{line-height:.82}.hb{gap:1rem}.hb .act{order:2}.hb .tx{order:3}.hero{padding-top:5.25rem}
+.cir{margin-inline:calc(var(--pad)*-1)}.cir>li{padding:2.5rem var(--pad)}.btn.w{width:100%}}
+@media(max-width:24rem){:root{--q:2px}#contact,.cf form{grid-template-columns:minmax(0,1fr)}#contact .cl address{font-size:1.0625rem}.bead{grid-template-columns:repeat(3,minmax(0,1fr))}.bead li,.bead span{font-size:.9375rem!important;letter-spacing:-.045em}.pt2 ul{gap:0 .9rem}.pt2 li{font-size:1.1875rem}}
+@media(min-width:48rem) and (max-width:61.99rem){.toc .ld{display:none!important}.toc .k{flex-basis:100%;color:var(--mid)}#insights{padding-bottom:calc(16vw + 4rem)}}
+@media(max-width:61.99rem){#why figure{width:auto;max-width:none;margin-right:calc(var(--pad)*-1)}.pl li{padding-bottom:3.5rem}.wd{row-gap:2rem!important}.wd li+li{margin-top:1.5rem}.cl{padding-bottom:16rem;background-image:linear-gradient(#06281f 45%,#06281f00 74%),url(assets/c/contact.webp)}.ix .l2 a:not(.va){padding:.3rem 0}.cl address{font-size:1.25rem}.cl address a:last-child{white-space:nowrap}}
+.pt2 li{white-space:nowrap}
+@media(max-width:29.99rem){.pt2 li{font-size:1.3125rem;margin-right:0}}
+@media(min-width:62rem){.cd li:first-child img{margin-left:-1.55rem}}
+@media(min-width:62rem) and (min-height:52rem){.ix{padding-top:2.25rem}}
+@media(max-height:46rem) and (min-width:62rem){.ix .l1{font-size:3rem}.ix .l2 a{font-size:1.3125rem;min-height:2.5rem}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a href="option-c.html" aria-label="Secure Traces home"><img src="assets/logo-pale.png" width="480" height="188" alt="Secure Traces"></a>
+<div class="rg"><a class="btn go" href="#contact">Contact</a><button class="mb" data-menu aria-expanded="false" aria-controls="menu"><span data-t>Menu</span><i aria-hidden="true"></i></button></div>
+<nav id="menu" aria-label="Main"><ul class="ix"><li><a class="l1" href="https://securetraces.com/services" data-for="sv">Services</a><ul class="l2"><li><a href="https://securetraces.com/services/ai-solutions">Artificial Intelligence Solutions &amp; Services</a></li><li><a href="https://securetraces.com/services/cybersecurity">Cybersecurity</a></li><li><a href="https://securetraces.com/services/ot-security">OT SOC: Operational Technology Security</a></li><li><a href="https://securetraces.com/services/healthcare-pharmacy">Healthcare IT Services &amp; Pharmacy Technology</a></li><li><a href="https://securetraces.com/services/insurance-pc">Insurance (P&amp;C) Technology</a></li><li><a href="https://securetraces.com/services/workforce-enablement">Workforce Enablement Services</a></li><li><a href="https://securetraces.com/services/erp-enterprise-applications">ERP &amp; Enterprise Applications</a></li><li><a class="va" href="https://securetraces.com/services">View all services</a></li></ul></li><li><a class="l1" href="https://securetraces.com/products" data-for="pr">Products</a><ul class="l2"><li><a href="https://securetraces.com/products#ai-code-review">AI Driven Code Review</a></li><li><a href="https://securetraces.com/products#attack-surface">Continuous Attack Surface Management</a></li><li><a href="https://securetraces.com/products#soc-automation">Agentic AI SOC Automation</a></li><li><a class="va" href="https://securetraces.com/products">View all products</a></li></ul></li><li><a class="l1" href="https://securetraces.com/about" data-for="in">Insights</a><ul class="l2"><li><a href="https://securetraces.com/vision">Vision</a></li><li><a href="https://securetraces.com/about">About Us</a></li><li><a href="https://securetraces.com/faq">FAQ</a></li><li><a class="va" href="https://securetraces.com/about">View all insights</a></li></ul></li><li class="lst"><a class="l1" href="https://securetraces.com/blog">Blog</a> <a class="l1 ct" href="#contact">Contact</a> <span class="tl"><a href="tel:+16784595255">+1 678 459 5255</a></span></li></ul></nav></header>
+<main id="main">
+<section id="home">
+<div class="hero"><picture><source media="(max-width:47.99rem)" srcset="assets/c/phone-1032.webp 1032w" sizes="100vw"><img src="assets/c/hero-1440.webp" srcset="assets/c/hero-1440.webp 1440w,assets/c/hero-2880.webp 2880w" sizes="100vw" width="2880" height="1800" fetchpriority="high" alt="A field of 25,000 pale dots turning around one amber dot, the full stop of the headline"></picture>
+<h1><span>The Art of</span> <span>the Possible<b>.</b></span></h1>
+<p class="ag">Agentic · Secure</p>
+<div class="hb"><p class="ln">AI First Cybersecurity and Healthcare Technology for the Modern Enterprise</p><p class="tx">Where agentic AI meets healthcare &amp; pharma modernization and cyber defense, engineered together to accelerate outcomes with security you can prove.</p><div class="act"><a class="btn" href="#services">Explore our services</a><a class="quiet" href="#contact">Contact us</a><a class="sc" href="#cards">Scroll</a></div></div></div>
+<div class="und lite" id="cards"><ul class="bd"><li><p>ISO 9001 &amp; 20000 Certified</p></li><li><p>HIPAA · GxP Aligned</p></li><li><p>24/7 SOC Operations</p></li></ul>
+<ul class="cd"><li><a href="https://securetraces.com/services/cybersecurity"><img src="assets/dots/p-surface.svg" width="176" height="112" alt="" loading="lazy"><p class="k">Provable Security</p><h3>Cyber Defense &amp; Resilience</h3><p>24/7 SOC operations with a posture you can prove.</p><p class="g">24/7 SOC · MITRE</p></a></li><li><a href="https://securetraces.com/services/ai-solutions"><img src="assets/dots/p-soc.svg" width="176" height="112" alt="" loading="lazy"><p class="k">Flagship</p><h3>Agentic AI</h3><p>Autonomous agents that move enterprise work from insight to action.</p><p class="g">12+ agents</p></a></li><li><a href="https://securetraces.com/services/healthcare-pharmacy"><img src="assets/c/p-care.svg" width="176" height="112" alt="" loading="lazy"><p class="k">Regulated Velocity</p><h3>Healthcare &amp; Pharma</h3><p>GxP aligned platforms built for regulated velocity.</p><p class="g">GxP · HIPAA · HITRUST</p></a></li></ul></div></section>
+
+<section id="trust"><h2>Trusted by industry leaders worldwide</h2><ul class="nm9"><li>Rivian</li><li>GE Energy</li><li>mondee »</li><li>PDMI</li><li>CookieYes</li><li>buds</li><li>Horizon Systems</li><li>Swanktek</li><li>Tekizma</li></ul></section>
+
+<section id="why" class="lite"><h2>Why Enterprises Trust Secure Traces for Cyber Defense</h2><p class="k">8+ Years of Secure Enterprise Technology Experience</p><figure><img src="assets/half/team.webp" width="1280" height="960" alt="Secure Traces team collaborating on cybersecurity and healthcare AI delivery" loading="lazy"></figure><div class="tx"><p>Secure Traces delivers cybersecurity at the core of everything we build, but we do not stop there. We provide secure cloud, Oracle, and enterprise IT solutions that help organizations protect critical systems, modernize operations, and respond decisively to real world threats.</p><p>Driven by actionable threat intelligence and hands on delivery experience, our solutions are practical, scalable, and designed to work in the environments businesses actually run.</p><h3>Why organizations choose Secure Traces</h3><ul class="dl"><li>Real world attack research backed by proven defensive execution</li><li>Expert led SOC, threat hunting, and risk management</li><li>Secure, scalable technology solutions without enterprise level complexity or cost</li></ul></div></section>
+
+<section id="start"><div><p class="k">Start the conversation</p><h2>Ready to modernize your enterprise with AI first security?</h2><p class="x">Book a no obligation consultation. Our team will map your priorities to a practical roadmap across AI, healthcare, and cyber.</p></div><div class="sg"><a class="sun" href="#contact">Request a Consultation</a><a class="quiet" href="#services">Explore Services</a></div></section>
+
+<section id="mission"><div class="mh"><h2>AI driven technology that enables confident acceleration</h2><div><p class="k">Our Mission</p><p>Our mission is to deliver secure, scalable technology that protects organizations, modernizes operations, and enables confident growth. Through research driven cybersecurity and enterprise IT solutions, including cloud and Oracle platforms, we help organizations of all sizes reduce risk without unnecessary complexity or cost.</p></div></div><ul class="wd"><li><h3>Protect</h3><p>Reduce risk with research driven defense.</p></li><li><h3>Modernize</h3><p>Cloud and Oracle platforms, done right.</p></li><li><h3>Accelerate</h3><p>Move faster with AI first operations.</p></li></ul></section>
+
+<section id="process" class="dk"><header class="ph"><h2>Follow the Path Where Security Meets Enterprise IT</h2><div><p class="k">Our Process</p><p>A proven four step delivery model that turns strategy into measurable outcomes, engineered to compound value at every phase.</p></div></header>
+<div class="story" data-story><ol class="story__steps"><li class="story__step" data-label=""><h3>Assessment &amp; Discovery</h3><p>Understand your environment, risks, and goals.</p><img src="assets/dots/s1-1600.webp" srcset="assets/dots/s1-800.webp 800w,assets/dots/s1-1600.webp 1600w" sizes="(min-width:62rem) 62vw,100vw" width="1600" height="1200" alt="25,000 dots spread across the whole frame" loading="lazy"></li><li class="story__step" data-label=""><h3>Strategy &amp; Planning</h3><p>Build a tailored roadmap aligned to your business.</p><img src="assets/c/s2-1600.webp" srcset="assets/c/s2-800.webp 800w,assets/c/s2-1600.webp 1600w" sizes="(min-width:62rem) 62vw,100vw" width="1600" height="1200" alt="The same dots sorted into nine columns" loading="lazy"></li><li class="story__step" data-label=""><h3>Implementation &amp; Monitoring</h3><p>Deploy, integrate, and maintain with precision.</p><img src="assets/c/s3-1600.webp" srcset="assets/c/s3-800.webp 800w,assets/c/s3-1600.webp 1600w" sizes="(min-width:62rem) 62vw,100vw" width="1600" height="1200" alt="Seven amber dots joined by a line in front of the same nine columns" loading="lazy"></li><li class="story__step" data-label=""><h3>Response &amp; Optimization</h3><p>Continuously improve and respond to change.</p><img src="assets/c/s4-1600.webp" srcset="assets/c/s4-800.webp 800w,assets/c/s4-1600.webp 1600w" sizes="(min-width:62rem) 62vw,100vw" width="1600" height="1200" alt="One large amber dot in front of the dimmed columns" loading="lazy"></li></ol></div>
+<ul class="rt"><li><span class="ds" style="--c:80;--r:125" aria-hidden="true"></span><p><b>10K</b>Sensors Monitored</p></li><li><span class="ds" style="--c:200;--r:125" aria-hidden="true"></span><p><b>25K</b>Events Processed Per Second</p></li></ul></section>
+
+<section id="journey"><div class="jh"><h2>Where AI, Healthcare, and Cyber meet enterprise scale</h2><div><p class="k">Our Journey</p><p>Numbers that reflect a decade of engineering discipline across our three focus areas.</p></div></div>
+<ul class="sz"><li><span class="ds" style="--c:4;--r:2" aria-hidden="true"></span><b>8+</b><h3>Years Experience</h3><p>Serving global enterprises</p></li><li><span class="ds" style="--c:4;--r:3" aria-hidden="true"></span><b>12+</b><h3>AI Agents Shipped</h3><p>From automation to insight</p></li><li><span class="ds" style="--c:10;--r:5" aria-hidden="true"></span><b>50+</b><h3>Healthcare Engagements</h3><p>HIPAA · GxP aligned</p></li></ul></section>
+
+<section id="video"><div><h2>See How We Deliver AI First Security</h2><p class="k">SECURE TRACES IN ACTION</p><p class="x">Watch how Secure Traces helps enterprises accelerate with confidence, combining agentic AI, healthcare modernization, and cyber defense into one delivery model.</p></div><video controls preload="none" playsinline poster="assets/live/poster.webp" width="1600" height="900" aria-label="Secure Traces, AI First Cybersecurity and Technology Solutions"><source src="assets/live/promo.mp4" type="video/mp4">Your browser does not support the video tag.</video></section>
+
+<section id="deliver" class="lite"><div class="h"><h2>AI, Healthcare, and Cyber, engineered together.</h2><div><p class="k">How We Deliver</p><p>Three focus areas, one AI first delivery model, built to accelerate the modern enterprise from strategy to production.</p></div></div>
+<ul class="cir"><li><h3>AI &amp; Agentic Automation</h3><p>Applied AI, LLM pipelines, and agentic workflows that accelerate enterprise decisions.</p><ul><li>Agentic workflows</li><li>LLM pipelines</li><li>Model governance</li></ul></li><li><h3>Healthcare Modernization</h3><p>AI driven clinical, pharmacy, and payer platforms, compliant, scalable, and outcome focused.</p><ul><li>HIPAA &amp; GxP ready</li><li>Clinical &amp; pharmacy</li><li>Payer platforms</li></ul></li><li><h3>Cyber Resilience</h3><p>Autonomous SOC, threat research, and defense engineering to keep the enterprise secure.</p><ul><li>Autonomous SOC</li><li>Threat research</li><li>Defense engineering</li></ul></li></ul>
+<div class="fit"><div><p class="k">Built for your outcomes</p><h2>See how our services fit your industry</h2></div><div><p>From agentic AI pilots to 24/7 SOC operations, every engagement is scoped to your risk profile, compliance needs, and growth goals.</p><div class="act"><a class="btn" href="#contact">Talk to an Expert</a><a class="quiet" href="#contact">Contact Us</a></div></div></div></section>
+
+<section id="services" class="lite"><div class="pro"><h2>Professional Security and Technology Designed for Modern Enterprises</h2><div><p>Security first solutions across cloud, enterprise IT, and critical platforms, built to scale, built to last.</p><dl><div><dt>Secure Operations &amp; Continuous Defense</dt><dd>Relentless protection and operational stability, 24/7</dd></div><div><dt>Modernization &amp; Secure Transformation</dt><dd>Secure cloud, Oracle, and enterprise platforms, built to scale with confidence</dd></div></dl><a class="quiet" href="https://securetraces.com/services">VIEW ALL SERVICES</a></div></div>
+<div class="toc"><div class="h"><div class="hl"><h2>AI first practices, purpose built for the enterprise</h2><span class="ld" aria-hidden="true"></span><p class="k">SERVICES</p></div><p>Led by AI and anchored by Healthcare and Cybersecurity, every practice is built for operational precision.</p></div>
+<ul><li><a href="https://securetraces.com/services/ai-solutions"><span class="im"><img src="assets/half/ai.webp" width="1024" height="768" alt="Artificial Intelligence (AI) Solutions &amp; Services by Secure Traces" loading="lazy"></span><div><div class="t"><h3>Artificial Intelligence (AI) Solutions &amp; Services</h3><span class="ld" aria-hidden="true"></span><p class="k">AI / ML</p></div><div class="e"><p class="d">Accelerate innovation and scalable decision making with custom AI models, agentic automation, and secure ML pipelines built for the enterprise.</p><span class="m">Learn More</span></div></div></a></li><li><a href="https://securetraces.com/services/healthcare-pharmacy"><span class="im"><img src="assets/half/health.webp" width="1024" height="768" alt="AI Driven Healthcare &amp; Pharmacy Solutions by Secure Traces" loading="lazy"></span><div><div class="t"><h3>AI Driven Healthcare &amp; Pharmacy Solutions</h3><span class="ld" aria-hidden="true"></span><p class="k">HEALTHCARE / PHARMA</p></div><div class="e"><p class="d">AI powered, compliant clinical and pharmacy technology, engineered for HIPAA, GxP, and modern healthcare workflows.</p><span class="m">Learn More</span></div></div></a></li><li><a href="https://securetraces.com/services/cybersecurity"><span class="im"><img src="assets/half/cyber.webp" width="1024" height="768" alt="Cybersecurity by Secure Traces" loading="lazy"></span><div><div class="t"><h3>Cybersecurity</h3><span class="ld" aria-hidden="true"></span><p class="k">CYBERSECURITY</p></div><div class="e"><p class="d">Proactive defense, intelligent threat detection, and resilient protection, keeping your organization secure across every layer of the modern enterprise.</p><span class="m">Learn More</span></div></div></a></li><li><a href="https://securetraces.com/services/erp-enterprise-applications"><span class="im"><img src="assets/half/oracle.webp" width="1024" height="768" alt="ERP &amp; Enterprise Applications by Secure Traces" loading="lazy"></span><div><div class="t"><h3>ERP &amp; Enterprise Applications</h3><span class="ld" aria-hidden="true"></span><p class="k">ERP / APPS</p></div><div class="e"><p class="d">Oracle Fusion Cloud ERP and custom built enterprise applications, implemented, integrated, and supported to run the business end to end.</p><span class="m">Learn More</span></div></div></a></li><li><a href="https://securetraces.com/services/ot-security"><span class="im"><img src="assets/half/ot.webp" width="1024" height="768" alt="OT SOC, Operational Technology Security by Secure Traces" loading="lazy"></span><div><div class="t"><h3>OT SOC: Operational Technology Security</h3><span class="ld" aria-hidden="true"></span><p class="k">OT / INDUSTRIAL</p></div><div class="e"><p class="d">Secure industrial environments and minimize operational risk with dedicated OT SOC monitoring across SCADA, ICS, and field systems.</p><span class="m">Learn More</span></div></div></a></li><li><a href="https://securetraces.com/services/insurance-pc"><span class="im"><img src="assets/half/insurance.webp" width="1024" height="768" alt="Technology Solutions for Insurance (P&amp;C) by Secure Traces" loading="lazy"></span><div><div class="t"><h3>Technology Solutions for Insurance (P&amp;C)</h3><span class="ld" aria-hidden="true"></span><p class="k">INSURANCE (P&amp;C)</p></div><div class="e"><p class="d">Drive efficiency with data driven underwriting, optimized claims processing, and modernized core insurance platforms.</p><span class="m">Learn More</span></div></div></a></li><li><a href="https://securetraces.com/services/workforce-enablement"><span class="im"><img src="assets/half/workforce.webp" width="1024" height="768" alt="Workforce Enablement Services by Secure Traces" loading="lazy"></span><div><div class="t"><h3>Workforce Enablement Services</h3><span class="ld" aria-hidden="true"></span><p class="k">WORKFORCE</p></div><div class="e"><p class="d">Align specialized AI, cybersecurity, and technology talent with your business needs through flexible engagement models.</p><span class="m">Learn More</span></div></div></a></li></ul></div></section>
+
+<section id="pillars" class="dk"><div class="b"><div class="h"><p class="k">PLATFORM PILLARS</p><h2>Three focus areas. One AI first partner.</h2><p>Agentic AI, Healthcare &amp; Pharma, and Cyber Defense, engineered together so enterprises can modernize faster, operate smarter, and stay resilient by design.</p><a class="btn" href="https://securetraces.com/products">Explore the platform</a></div>
+<ul class="pl"><li><p class="n"><b>12+</b> <span>agents shipped</span></p><div><h3>Agentic AI</h3><p class="p">Autonomous agents, LLM pipelines, and intelligent automation that turn enterprise data into decisions and decisions into action.</p><p class="g"></p><a class="quiet" href="https://securetraces.com/services/ai-solutions">Learn more about Agentic AI</a></div></li><li><p class="n"><b>50+</b> <span>healthcare engagements</span></p><div><h3>Healthcare &amp; Pharma Modernization</h3><p class="p">AI driven clinical, pharmacy, and payer platforms engineered for HIPAA, GxP, and regulated velocity.</p><p class="g"></p><a class="quiet" href="https://securetraces.com/services/healthcare-pharmacy">Learn more about Healthcare &amp; Pharma Modernization</a></div></li><li><p class="n"><b>10K</b> <span>sensors monitored</span></p><div><h3>Cyber Defense &amp; Resilience</h3><p class="p">24/7 SOC operations, threat research, and defense engineering that keep your enterprise secure and provably resilient.</p><p class="g">24/7 SOC · MITRE mapped</p><a class="quiet" href="https://securetraces.com/services/cybersecurity">Learn more about Cyber Defense &amp; Resilience</a></div></li></ul></div>
+<div class="plt"><div class="pi"><img src="assets/half/platform.webp" width="1280" height="960" alt="Agentic AI, Healthcare AI, and Cybersecurity platform by Secure Traces" loading="lazy"></div><div class="pt2"><p class="k">AI First Delivery</p><h3>Agentic AI, Healthcare, and Cyber, engineered together.</h3><ul><li>Agentic AI</li> <li>Healthcare</li> <li>Cyber Defense</li> <li>Cloud/ERP</li> </ul></div></div></section>
+
+<section id="clients"><blockquote><p class="big">“Secure Traces showcased strong pharma expertise through a secure, well designed architecture aligned with our regulatory needs. Their technical approach gave us confidence in both compliance and long term resilience.”</p><cite>Leading Pharmaceuticals claims processing company CIO<span>Client</span></cite></blockquote>
+<div class="two"><blockquote><p class="q">“Secure Traces engaged immediately and brought exceptional expertise to our breach assessment, helping us quickly understand risks and stabilize our environment. Their speed, precision, and clear guidance made a critical difference during a high pressure situation. Professional, reliable, and proactive. The solutions provided exceeded our expectations and gave us peace of mind in managing our systems.”</p><cite>Hi tech industry CIO<span>Client</span></cite></blockquote><blockquote><p class="q">“Secure Traces delivered high quality penetration testing and vulnerability assessments with impressive speed and precision. Their actionable insights enabled us to strengthen our security posture quickly without disrupting business operations.”</p><cite>CIO Mondee travel<span>Client</span></cite></blockquote></div>
+<div class="e"><p class="k">TRUSTED CLIENTS</p><h2>Discover Solutions That Keep Your Business Secure</h2><div><p>Advanced cybersecurity, AI, and technology solutions designed to protect your organization while enabling innovation, digital transformation, and sustainable growth.</p><p class="k">Trusted Clients</p></div></div></section>
+
+<section id="insights" class="lite"><div class="h"><div><p class="k">INSIGHTS</p><h2>Your AI, Healthcare, and Cyber hub</h2></div><a class="btn" href="https://securetraces.com/blog">View all</a></div>
+<ul class="ps"><li class="one"><a href="https://securetraces.com/blog/what-is-an-mcp-gateway"><i><img src="assets/half/blog1.webp" width="1024" height="768" alt="Featured image for the article about MCP gateways" loading="lazy"></i><div><time>Apr 12, 2026</time><h3>What Is an MCP Gateway, and Why Getting It Right Defines the AI Era</h3><p>AI agents are only as powerful as the tools they can reach. Here is how to govern agentic connectivity at scale.</p></div></a></li><li class="s"><a href="https://securetraces.com/blog/why-healthcare-is-the-biggest-target-for-cyber-attacks"><i><img src="assets/half/blog2.webp" width="1024" height="768" alt="Featured image for the article about cyber attacks on healthcare" loading="lazy"></i><div><time>Feb 23, 2026</time><h3>Why Healthcare is the Biggest Target for Cyber Attacks</h3><p>From valuable patient data to vulnerable medical devices, here is what makes the sector so attractive to cybercriminals.</p></div></a></li><li class="s"><a href="https://securetraces.com/blog/ai-governance-cybersecurity-2-0"><i><img src="assets/half/blog3.webp" width="1024" height="768" alt="Featured image for the article about AI governance" loading="lazy"></i><div><time>Mar 18, 2026</time><h3>AI Governance = Cybersecurity 2.0: Why Security Teams Must Lead the AI Era</h3><p>AI is no longer an emerging technology, it is now central to enterprise risk and resilience.</p></div></a></li><li class="s"><a href="https://securetraces.com/blog/pitfalls-of-diy-soc-operations"><i><img src="assets/half/blog4.webp" width="1024" height="768" alt="Featured image for the article about DIY SOC operations" loading="lazy"></i><div><time>Jan 2, 2026</time><h3>The Pitfalls of DIY SOC Operations and Why AI Driven Security Changes the Equation for Small and Mid Size Companies</h3><p>In the digital landscape of today, small and mid size organizations face an...</p></div></a></li></ul></section>
+
+<section id="alliances"><ul class="bead"><li><span>LogRhythm®</span></li><li><span>wazuh.</span></li><li><span>SentinelOne®</span></li><li><span>CrowdStrike</span></li><li><span>exabeam®</span></li><li><span>ORACLE® PartnerNetwork</span></li></ul><div class="al"><h2>Cybersecurity and Technology Alliances Driving Secure Innovation</h2><p>Our trusted partners deliver advanced cybersecurity and technology expertise, empowering organizations to establish resilient digital frameworks while enabling proactive, AI driven defense strategies.</p></div></section>
+
+<section id="certs" class="dk"><div class="h"><h2>Certified, audited, and trusted by global standards</h2><p class="k">EXPERTISE MEETS ACCREDITATION</p></div><ul class="ce"><li><b>ISO 9001</b> <span>Certified</span></li><li><b>ISO/IEC 20000</b> <span>Certified</span></li><li><b>NMSDC Certified</b> <span>Certified</span></li><li><b>ISO/IEC 20000-1:2018</b> <span>Certified</span></li></ul></section>
+
+<section id="faq" class="lite"><header><p class="k">FAQ</p><h2>Frequently asked questions</h2><p>Quick answers about Secure Traces, our industries, certifications, and how engagements start.</p></header><div><details open><summary>What does Secure Traces do?</summary><p>Secure Traces is an enterprise technology partner that delivers cybersecurity, agentic AI, Oracle Cloud and ERP, OT security, and industry specific modernization for healthcare, insurance, financial services, and manufacturing. The firm designs, builds, and operates the underlying platforms, combining senior consultants, 24×7 managed services, and governed AI to reduce risk and accelerate measurable business outcomes.</p></details><details><summary>Where is Secure Traces located?</summary><p>Secure Traces is headquartered in the United States and delivers globally through distributed engineering, SOC, and consulting teams. Clients across North America, EMEA, and APAC are served through a follow the sun model that supports 24×7 security monitoring, ERP operations, and AI platform support without hand off gaps.</p></details><details><summary>What industries does Secure Traces serve?</summary><p>Secure Traces focuses on regulated and mission critical industries: healthcare and pharma, insurance (Property &amp; Casualty), financial services, and manufacturing with connected operations. Each industry practice combines domain specialists with the core cybersecurity, AI, and Oracle capabilities of the firm so programs are engineered for the specific compliance, uptime, and audit requirements of that sector.</p></details><details><summary>Is Secure Traces certified?</summary><p>Yes. Secure Traces is ISO 9001 certified for quality management and ISO/IEC 20000-1:2018 certified for IT service management, and is an NMSDC certified Minority Business Enterprise (MBE). Client engagements are additionally aligned to NIST CSF, ISO/IEC 27001, HIPAA, and IEC 62443 depending on scope and industry.</p></details><details><summary>How do I start an engagement with Secure Traces?</summary><p>Start with a discovery call by contacting Secure Traces through the website. Most engagements begin with a two to four week assessment covering current state, priority risks, and outcomes; the resulting roadmap includes fixed scope options, managed service pricing, and a delivery plan. From signed statement of work to first value is typically four to eight weeks.</p></details><details><summary>How is Secure Traces different from a traditional consulting firm?</summary><p>Secure Traces combines senior consulting with production engineering and 24/7 managed operations under one roof. Clients get the architecture and strategy of a top tier consultancy plus the delivery accountability of a managed service provider, with cybersecurity, AI, and Oracle expertise integrated rather than siloed across three vendors.</p></details><details><summary>What is agentic AI and how is it different from a chatbot?</summary><p>A chatbot answers questions from a fixed knowledge source. An agent plans, uses tools, and takes actions across enterprise systems to complete a goal, reading data, calling APIs, updating records, and escalating when it hits a policy boundary. Agentic AI is what turns a chat interface into an autonomous worker, and that shift is what requires governance, observability, and an MCP gateway.</p></details><details><summary>Does Secure Traces offer 24/7 SOC monitoring?</summary><p>Yes. The Secure Traces SOC runs continuously, monitoring over 10,000 sensors and processing up to 25,000 events per second. Detection is MITRE ATT&amp;CK mapped so every alert is correlated to known adversary tactics, and clients receive defined escalation support and reporting under agreed service level agreements.</p></details><details><summary>Can AI agents be deployed securely in a regulated environment?</summary><p>Yes, but only with governance in place. In regulated environments, agents run behind an MCP gateway with data loss prevention, PHI and PII redaction, per tool authorization, and complete audit trails. Secure Traces has deployed agentic AI in healthcare, insurance, and financial services where HIPAA, HITRUST, and NAIC aligned controls are enforced at the gateway, not left to the model.</p></details><details><summary>What engagement models does Secure Traces offer?</summary><p>Three models: project based for defined deliverables with a fixed scope and timeline; managed services for ongoing cybersecurity, AI, or enterprise application operations under agreed service level agreements; and workforce enablement that places specialized AI, cybersecurity, and technology professionals within the client organization on a flexible basis.</p></details><details><summary>Does Secure Traces sign HIPAA Business Associate Agreements and standard security contracts?</summary><p>Yes. Secure Traces executes HIPAA Business Associate Agreements for all engagements involving protected health information, along with non disclosure agreements, data processing addenda, and service level agreements. All contracts can be negotiated to align with client procurement and regulatory requirements.</p></details></div></section>
+
+<section id="contact" class="dk"><div class="cl"><h2>Build your AI, Healthcare, and Cyber roadmap with us.</h2><p class="k">Request a Consultation</p><p class="x">Tell us what you are working on and a Secure Traces expert will reply within one business day.</p><address><a href="tel:+16784595255">+1 678 459 5255</a><a href="mailto:info@securetraces.com">info@securetraces.com</a><a href="https://maps.google.com/?q=270+Prospect+Pl+Alpharetta+GA+30005">270 Prospect Pl, Alpharetta, GA 30005</a></address></div><div class="cf"><form data-form action="#contact"><div class="field"><label for="n">Full name</label><input id="n" name="name" autocomplete="name" placeholder="Jane Doe" required aria-describedby="ne"><span class="err" id="ne"></span></div><div class="field"><label for="e">Work email</label><input id="e" name="email" type="email" autocomplete="email" placeholder="jane@company.com" required aria-describedby="ee"><span class="err" id="ee"></span></div><div class="field w"><label for="c">Company (optional)</label><input id="c" name="company" autocomplete="organization" placeholder="Company name"></div><div class="field w"><label for="m">How can we help?</label><textarea id="m" name="message" rows="3" placeholder="Briefly describe your priority or challenge" required aria-describedby="me"></textarea><span class="err" id="me"></span></div><button class="btn w">Submit request</button><p class="w" data-done role="status"></p></form></div></section>
+</main>
+<footer class="lite"><p class="fl">Security first technology that protects, modernizes, and scales enterprise environments.</p>
+<div class="fr"><div><div class="gr"><h2>Company</h2><p class="run"><a href="https://securetraces.com/">Home</a>, <a href="https://securetraces.com/about">About</a>, <a href="https://securetraces.com/vision">Vision</a>, <a href="https://securetraces.com/blog">Blog</a>, <a href="https://securetraces.com/contact">Contact</a>.</p></div><div class="gr"><h2>Our Services</h2><p class="run"><a href="https://securetraces.com/services/ai-solutions">AI Solutions</a>, <a href="https://securetraces.com/services/cybersecurity">Cybersecurity</a>, <a href="https://securetraces.com/services/ot-security">OT Security</a>, <a href="https://securetraces.com/services/healthcare-pharmacy">Healthcare &amp; Pharmacy</a>, <a href="https://securetraces.com/services/insurance-pc">Insurance Solutions (P&amp;C)</a>, <a href="https://securetraces.com/services/workforce-enablement">Workforce Enablement</a>, <a href="https://securetraces.com/services/erp-enterprise-applications">ERP &amp; Enterprise Apps</a>.</p></div><div class="gr"><h2>Industries</h2><p class="run"><a href="https://securetraces.com/industries/healthcare">Healthcare</a>, <a href="https://securetraces.com/industries/insurance">Insurance</a>, <a href="https://securetraces.com/industries/financial-services">Financial Services</a>, <a href="https://securetraces.com/industries/manufacturing">Manufacturing</a>.</p></div></div>
+<address class="ad"><a href="tel:+16784595255">+1 678 459 5255</a><a href="mailto:info@securetraces.com">info@securetraces.com</a><a href="https://maps.google.com/?q=270+Prospect+Pl+Alpharetta+GA+30005">270 Prospect Pl, Alpharetta, GA 30005</a><a href="https://securetraces.com/assets/capability-statement-DAxTabYh.pdf">Capability Statement (PDF)</a></address></div>
+<div class="fe"><img src="assets/logo-color-ink.png" width="480" height="188" loading="lazy" alt="Secure Traces"><p>ISO 9001 certified · ISO/IEC 20000-1:2018 certified · NMSDC certified Minority Business Enterprise<br>© 2026 Secure Traces Inc. All rights reserved.</p><p class="lg"><a href="https://securetraces.com/llm-info">LLM Info</a> <a href="https://securetraces.com/authors">Authors</a> <a href="https://securetraces.com/terms-conditions">Terms</a> <a href="https://securetraces.com/faq">FAQ</a> <a href="https://securetraces.com/sitemap">Sitemap</a> <a href="https://securetraces.com/help-support">Support</a> <a href="https://securetraces.com/contact">Contact</a> </p></div>
+<picture class="wm"><source media="(max-width:47.99rem)" srcset="assets/c/mark-phone.webp" width="1170" height="840"><img src="assets/c/mark-1440.webp" srcset="assets/c/mark-1440.webp 1440w,assets/c/mark-2880.webp 2880w" sizes="100vw" width="2880" height="640" alt="Secure Traces, drawn with 25,000 dots" loading="lazy"></picture></footer>
+<script src="assets/shared.js" defer></script><script src="assets/scroll-story.js" defer></script><script src="assets/switch.js" defer></script>
+<script src="assets/c/dots.js" defer></script>
+<script>
+// Header: steps aside while reading down, returns on the way up. The amber dot shows how far the page is read.
+(() => {
+  const r = document.documentElement, marks = { services: 'sv', pillars: 'pr', insights: 'in' }; let last = scrollY, q = 0;
+  const run = () => { q = 0; const y = scrollY, d = y - last; r.classList.toggle('bar', y > 160 || (r.classList.contains('bar') && y > 4));
+    if (Math.abs(d) > 6) { r.classList.toggle('bar-on', d < 0); last = y; }
+    r.style.setProperty('--y', Math.min(1, y / Math.max(1, r.scrollHeight - innerHeight)).toFixed(4)); };
+  addEventListener('scroll', () => { if (!q) q = requestAnimationFrame(run); }, { passive: true }); run();
+  document.querySelector('[data-menu]').addEventListener('click', () => { let id = ''; document.querySelectorAll('main section[id]').forEach((s) => { if (s.getBoundingClientRect().top < innerHeight / 2) id = s.id; });
+    document.querySelectorAll('.ix .l1').forEach((a) => { const on = id === 'contact' ? a.hash === '#contact' : marks[id] && a.dataset.for === marks[id]; on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'); }); });
+})();
+</script>
+<script type="module">
+// While the index is open, keep the keyboard inside it.
+const root = document.documentElement, rest = document.querySelectorAll('main,body>footer');
+new MutationObserver(() => rest.forEach((e) => { e.inert = root.classList.contains('menu-open'); })).observe(root, { attributes: true, attributeFilter: ['class'] });
+// Live dots for wide screens with motion allowed. Everyone else keeps the still pictures.
+const wide = matchMedia('(min-width:62rem)').matches, calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+if (wide && !calm) {
+  await document.fonts.ready;
+  const hero = document.querySelector('.hero'), stop = hero.querySelector('h1 b'), hc = document.createElement('canvas'); hc.setAttribute('aria-hidden', 'true');
+  hero.querySelector('picture').after(hc);
+  const at = () => { const r = hc.getBoundingClientRect(), s = stop.getBoundingClientRect(); return [(s.left + s.width / 2 - r.left) / r.width, (s.bottom - s.height * .3 - r.top) / r.height]; };
+  const a = Dots.mount(hc, 'hero', at);
+  if (!a) hc.remove(); else {
+    hero.classList.add('live');
+    hero.addEventListener('pointermove', (e) => { const r = hc.getBoundingClientRect(); a.pointer((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height); });
+    hero.addEventListener('pointerleave', () => a.pointer(-9, -9));
+    let d = null;
+    // scroll-story.js has already built the pinned stage and marks the current step. The dots follow that mark.
+    const story = document.querySelector('[data-story]'), stage = story.querySelector('.story__stage'), steps = [...story.querySelectorAll('.story__step')];
+    if (stage) {
+      const cv = document.createElement('canvas'), NS = 'http://www.w3.org/2000/svg', lnk = document.createElementNS(NS, 'svg'), pl = document.createElementNS(NS, 'polyline');
+      for (const [k, v] of [['class', 'lnk'], ['viewBox', '0 0 100 100'], ['preserveAspectRatio', 'none']]) lnk.setAttribute(k, v);
+      for (const [k, v] of [['fill', 'none'], ['stroke', '#ffb32a'], ['stroke-width', '3'], ['vector-effect', 'non-scaling-stroke']]) pl.setAttribute(k, v);
+      lnk.append(pl); stage.prepend(cv, lnk);
+      d = Dots.mount(cv, 'wide');
+      if (d) {
+        stage.classList.add('gl');
+        pl.setAttribute('points', d.data().line.map(([x, y]) => (36 + x * .62) + ',' + y).join(' '));
+        const follow = () => { const i = Math.max(0, steps.findIndex((s) => s.classList.contains('is-on'))); d.go(i, 1100); lnk.classList.toggle('on', i === 2); };
+        const w = new MutationObserver(follow); steps.forEach((s) => w.observe(s, { attributes: true, attributeFilter: ['class'] })); follow();
+      } else { cv.remove(); lnk.remove(); }
+    }
+    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { a.size(); if (d) d.size(); }, 200); });
+  }
+}
+</script>
+</body></html>
