@@ -127,3 +127,4 @@ header.top::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height
 @media print{.js [data-r],.js [data-r] *{opacity:1!important;transform:none!important;clip-path:none!important}}
 
 @keyframes tabin{from{transform:scale(1.05)}}
+.js .done .wd{overflow:visible}
